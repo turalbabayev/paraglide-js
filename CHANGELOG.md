@@ -1,5 +1,11 @@
 # @inlang/paraglide-js
 
+## 3.3.1
+
+### Patch Changes
+
+- 1550852: When `paraglide-js init` runs without a terminal, as under a coding agent, its error now suggests `--machine-translation gt` along with `--yes`, so unattended setup can include machine translation with General Translation.
+
 ## 3.3.0
 
 ### Minor Changes
